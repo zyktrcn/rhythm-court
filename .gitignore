@@ -1,0 +1,56 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS Files
+*.log
+.DS_Store
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+output.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof
+
+# Kotlin, Android outputs and signing secrets
+.kotlin/
+*.aab
+*.apks
+key.properties
+keystore.properties
+.env
+.env.*
+!.env.example
+
+# PICO host integration generated on each developer machine
+/.pico-env.json
+/.agents/skills/
+/PICO-SPATIAL-AGENTIC-TOOLS.AGENTS.md
+/AGENTS.md
+
+# Local captures and asset tooling. Published examples live in media/.
+/screenshots/
+__pycache__/
+*.py[cod]
+.venv/
